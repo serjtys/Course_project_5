@@ -10,3 +10,5 @@ requests==2.31.0
 coverage==7.3.2
 flake8==6.1.0
 drf-yasg==1.21.7
+black==23.9.1
+isort==5.12.0

@@ -1,0 +1,22 @@
+[flake8]
+max-line-length = 120
+exclude =
+    migrations,
+    .venv,
+    __pycache__,
+    .git,
+    .vscode,
+    .idea,
+    *.pyc,
+    settings.py,
+    manage.py,
+    config/wsgi.py,
+    config/asgi.py,
+    habits/management/commands/get_telegram_chat_id.py,
+    habits/tasks.py
+ignore =
+    E501,
+    W503,
+    E203,
+    F401,
+    F403
